@@ -1,4 +1,7 @@
+Telegram channel: Kali_legends
+
 Python Video Downloader (GUI)
+
 A simple yet powerful graphical video downloader built with Python.
 It allows you to download videos and audio from multiple platforms such as YouTube, Twitter, Instagram, and more — all through an easy-to-use graphical interface.
 
@@ -22,3 +25,4 @@ Place a TrueType font named CustomFont.ttf in the project root to have the app u
 
 
 - If you prefer to keep fonts in a dedicated `fonts/` folder, tell me and I will move them and update the code accordingly.
+
