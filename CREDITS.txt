@@ -1,0 +1,4 @@
+Author: legend
+Telegram: @Kali_legends
+
+This file is included by the application to provide attribution.

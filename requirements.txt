@@ -1,0 +1,4 @@
+yt-dlp
+Pillow
+# Optional, helpful for console progress if you use CLI: tqdm
+# pyinstaller (dev) can be installed separately when building a standalone executable
